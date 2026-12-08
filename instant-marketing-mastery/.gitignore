@@ -1,0 +1,5 @@
+# This repository is PUBLIC. Never commit confidential client material.
+# Generated deliverables
+outputs/
+# Per-client confidential notes (pricing, contracts, partner terms, performance data)
+clients/*/private/
